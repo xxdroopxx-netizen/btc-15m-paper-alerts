@@ -1,14 +1,9 @@
 {
-  "last_candle": 1796576400,
-  "position": {
-    "entry_time": "2026-12-06 09:30 UTC",
-    "entry_price": 44220.41916,
-    "quantity_btc": 0.002261398736139886,
-    "entry_fee": 0.1
-  },
-  "realized_pnl": -64.99031195299371,
-  "closed_trades": 141,
-  "wins": 23,
+  "last_candle": 1796598900,
+  "position": null,
+  "realized_pnl": -62.88909434098443,
+  "closed_trades": 143,
+  "wins": 24,
   "peak_equity": 1000.0,
   "max_drawdown_pct": 6.5805526920261395
 }
