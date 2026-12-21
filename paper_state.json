@@ -1,9 +1,9 @@
 {
-  "last_candle": 1797831900,
+  "last_candle": 1797865200,
   "position": null,
-  "realized_pnl": -74.52665445007747,
-  "closed_trades": 179,
+  "realized_pnl": -75.96796724302969,
+  "closed_trades": 180,
   "wins": 35,
   "peak_equity": 1000.0,
-  "max_drawdown_pct": 7.452665445007744
+  "max_drawdown_pct": 7.596796724302965
 }
