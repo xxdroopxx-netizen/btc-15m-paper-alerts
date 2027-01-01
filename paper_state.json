@@ -1,6 +1,11 @@
 {
-  "last_candle": 1798766100,
-  "position": null,
+  "last_candle": 1798792200,
+  "position": {
+    "entry_time": "2027-01-01 07:00 UTC",
+    "entry_price": 49321.02819,
+    "quantity_btc": 0.002027532751644365,
+    "entry_fee": 0.1
+  },
   "realized_pnl": -79.07088978678179,
   "closed_trades": 209,
   "wins": 42,
